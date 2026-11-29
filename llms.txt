@@ -8,7 +8,6 @@
 
 ## 定位
 命令行工具（bin 名 `facet`），不是库也不是 skill：没有可 import 的 API，只通过 CLI 调用。
-Agent 侧另有 cs-mcp 把它包成 MCP 工具（`facet_build` / `facet_templates`），底层仍调这个 CLI。
 
 ## 安装与运行
 ```bash
@@ -27,5 +26,5 @@ facet --help                      # 参数与模板清单
 - 协作硬规矩见 `AGENTS.md`（本仓是纯工具仓，不放文章与站点代码）
 
 ## 关键约束
-- 本仓只放工具与示例；文章与分享站在私有仓，本仓不发布 npm，走 git 分发（消费方：cs-mcp 与本地 CLI）。
+- 本仓只放工具与示例；文章与分享站在私有仓，本仓不发布 npm，走 git 分发。
 - 模板改动需回归四类输出（slides / PDF / 长图 / 简历）。

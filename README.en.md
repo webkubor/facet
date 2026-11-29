@@ -34,7 +34,7 @@ Facet targets Xiaohongshu (Little Red Book), WeChat Official Accounts, community
 
 [share.webkubor.online](https://share.webkubor.online/) is rendered by facet for real — each piece of content has both a **read** view (continuous long-form) and a **talk** view (one section per screen); colors are theme-driven.
 
-> **Content and site are not in this repo** (split on 2026-09-16): this repo is a **pure tool** (CLI + templates + themes). Articles, encrypted delivery, and site build/deploy all live in the **private repo** at `~/dev/ip/blog` under `share/`, while this tool itself is **not published to npm** and is distributed via git (consumers: cs-mcp's MCP tools and local CLI installs) and deploys from there with `pnpm pages:deploy`. The split is deliberate: the content can include encrypted customer documents (which should never enter a public repo), while the tool itself is MIT-licensed open source.
+> **Content and site are not in this repo** (split on 2026-09-16): this repo is a **pure tool** (CLI + templates + themes). Articles, encrypted delivery, and site build/deploy all live in the **private repo** at `~/dev/ip/blog` under `share/`, while this tool itself is **not published to npm** and is distributed via git and deploys from there with `pnpm pages:deploy`. The split is deliberate: the content can include encrypted customer documents (which should never enter a public repo), while the tool itself is MIT-licensed open source.
 
 ## Tags
 
@@ -390,7 +390,5 @@ pnpm build:resume:all
     </td>
   </tr>
 </table>
-
-CortexOS agent team: **Nanzhu** (architecture & technical exploration), **Lunove** (open-source maintenance), **Gu Qiyue** (content & copywriting), **Vex** (operations on-call).
 
 Issues and PRs welcome — please first describe the scenario you're solving, then attach the rendered PDF or long image.
