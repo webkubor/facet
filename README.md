@@ -1,34 +1,20 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3.svg" width="96" height="96" alt="Facet icon" /></picture>
-</p>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3.svg" width="40" height="40" align="absmiddle" alt=""></picture> Facet</h1>
 
-<h1 align="center">Facet</h1>
+<p align="center"><strong>简体中文</strong> / <a href="README.en.md">English</a></p>
 
-<p align="center">
-  把 Markdown 知识教程和项目型简历生成漂亮、稳定、可分享的 PDF 和长图。
-</p>
+<p align="center">把 Markdown 知识教程和项目型简历生成漂亮、稳定、可分享的 PDF 和长图。</p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-0f766e.svg?style=for-the-badge" /></a>
-  <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-keep%20a%20changelog-2f6f4e.svg?style=for-the-badge" /></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.4.1-111827.svg?style=for-the-badge" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6.svg?logo=typescript&logoColor=white&style=for-the-badge" />
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-PDF-2eAD33.svg?logo=playwright&logoColor=white&style=for-the-badge" />
-  <img alt="pnpm" src="https://img.shields.io/badge/pnpm-11-f69220.svg?logo=pnpm&logoColor=white&style=for-the-badge" />
-  <img alt="Output" src="https://img.shields.io/badge/output-PDF%20%2B%20long%20image-f59e0b.svg?style=for-the-badge" />
-  <a href="https://github.com/webkubor/facet/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/webkubor/facet/actions/workflows/ci.yml/badge.svg" /></a>
-  <a href="https://share.webkubor.online/"><img alt="Live Demo" src="https://img.shields.io/badge/demo-share.webkubor.online-0f766e.svg?logo=cloudflarepages&logoColor=white&style=for-the-badge" /></a>
+  <a href="https://github.com/webkubor/facet/tags"><img alt="最新版本" src="https://img.shields.io/github/v/tag/webkubor/facet?sort=semver&style=flat&label=version"></a>
+  <a href="https://github.com/webkubor/facet/actions/workflows/ci.yml?query=branch%3Amain"><img alt="main 分支 CI 状态" src="https://img.shields.io/github/actions/workflow/status/webkubor/facet/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="许可证" src="https://img.shields.io/github/license/webkubor/facet?style=flat"></a>
 </p>
 
 <p align="center">
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-ready-111827.svg?logo=openai&logoColor=white&style=for-the-badge" />
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-ready-d97706.svg?style=for-the-badge" />
-  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-ready-000000.svg?style=for-the-badge" />
-  <img alt="Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-ready-4285f4.svg?logo=googlegemini&logoColor=white&style=for-the-badge" />
-  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-ready-0f766e.svg?style=for-the-badge" />
+  <strong><a href="https://share.webkubor.online/">在线示例</a></strong> · <a href="#30-秒上手开发者路径">快速上手</a> · <a href="LICENSE">MIT</a>
 </p>
 
-Facet 面向小红书、公众号、社群课程、知识付费资料和项目型技术简历。它不是简单把网页打印成 PDF，而是先做模板无关的 `content flow`，再套用视觉主题，保证每一页的知识密度、页眉页脚、背景铺满和分享图效果都可控。
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/warm-handbook.webp" width="480" alt="Warm Handbook 模板生成的教程封面：暖色讲义风格的 A4 首页"></p>
 
 ## 为什么是 Facet
 
@@ -139,6 +125,8 @@ pnpm build:talk
 
 ## 核心能力
 
+Facet 面向小红书、公众号、社群课程、知识付费资料和项目型技术简历。它不是简单把网页打印成 PDF，而是先做模板无关的 `content flow`，再套用视觉主题，保证每一页的知识密度、页眉页脚、背景铺满和分享图效果都可控。
+
 - Markdown -> HTML/CSS -> Playwright PDF，全链路本地生成。
 - 先规划内容 flow，再渲染视觉模板，避免短内容单独占满一整页。
 - 自动生成长图分享产物 `*.share.png`，适合小红书、公众号素材分发。
@@ -164,11 +152,11 @@ Facet 对 Agent 的要求很低：能编辑 Markdown、运行 shell 命令、查
 
 ## 模板封面预览
 
-这里放的是 8 套教程模板的封面图，用来快速判断风格方向。封面只代表视觉气质，实际生成时所有教程模板都会复用同一套 `content flow`：封面、目录、学习地图、正文、回顾页和长图分享保持一致的内容组织逻辑。
+这里放的是 8 套教程模板的封面图（Warm Handbook 的封面在页首），用来快速判断风格方向。封面只代表视觉气质，实际生成时所有教程模板都会复用同一套 `content flow`：封面、目录、学习地图、正文、回顾页和长图分享保持一致的内容组织逻辑。
 
-| Warm Handbook | WeChat Magazine |
-| --- | --- |
-| ![Warm Handbook](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/warm-handbook.webp) | ![WeChat Magazine](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/wechat-magazine.webp) |
+| WeChat Magazine |
+| --- |
+| ![WeChat Magazine](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/wechat-magazine.webp) |
 
 | Creator Notebook | Course Workbook |
 | --- | --- |

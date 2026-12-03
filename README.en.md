@@ -1,34 +1,20 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3.svg" width="96" height="96" alt="Facet icon" /></picture>
-</p>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3.svg" width="40" height="40" align="absmiddle" alt=""></picture> Facet</h1>
 
-<h1 align="center">Facet</h1>
+<p align="center"><a href="README.md">简体中文</a> / <strong>English</strong></p>
 
-<p align="center">
-  Generate beautiful, stable, shareable PDFs and long images from Markdown knowledge tutorials and project-style resumes.
-</p>
+<p align="center">Generate beautiful, stable, shareable PDFs and long images from Markdown knowledge tutorials and project-style resumes.</p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-0f766e.svg" /></a>
-  <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-keep%20a%20changelog-2f6f4e.svg" /></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.4.1-111827.svg" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6.svg?logo=typescript&logoColor=white" />
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-PDF-2eAD33.svg?logo=playwright&logoColor=white" />
-  <img alt="pnpm" src="https://img.shields.io/badge/pnpm-11-f69220.svg?logo=pnpm&logoColor=white" />
-  <img alt="Output" src="https://img.shields.io/badge/output-PDF%20%2B%20long%20image-f59e0b.svg" />
-  <a href="https://github.com/webkubor/facet/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/webkubor/facet/actions/workflows/ci.yml/badge.svg" /></a>
-  <a href="https://share.webkubor.online/"><img alt="Live Demo" src="https://img.shields.io/badge/demo-share.webkubor.online-0f766e.svg?logo=cloudflarepages&logoColor=white" /></a>
+  <a href="https://github.com/webkubor/facet/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/webkubor/facet?sort=semver&style=flat&label=version"></a>
+  <a href="https://github.com/webkubor/facet/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI status on main" src="https://img.shields.io/github/actions/workflow/status/webkubor/facet/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/webkubor/facet?style=flat"></a>
 </p>
 
 <p align="center">
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-ready-111827.svg?logo=openai&logoColor=white" />
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-ready-d97706.svg" />
-  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-ready-000000.svg" />
-  <img alt="Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-ready-4285f4.svg?logo=googlegemini&logoColor=white" />
-  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-ready-0f766e.svg" />
+  <strong><a href="https://share.webkubor.online/">Live demo</a></strong> · <a href="#30-second-start-developer-path">Quick start</a> · <a href="LICENSE">MIT</a>
 </p>
 
-Facet targets Xiaohongshu (Little Red Book), WeChat Official Accounts, community courses, knowledge-payment materials, and project-style technical resumes. It doesn't just print a webpage to PDF — it first does template-agnostic `content flow` planning, then applies a visual theme, so every page's knowledge density, header/footer, full-bleed background, and share-image effect stay under control.
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/warm-handbook.webp" width="480" alt="Tutorial cover rendered with the Warm Handbook template: a warm handbook-style A4 front page"></p>
 
 ## Live Demo
 
@@ -122,6 +108,8 @@ Use `--wechat-preview` to produce a local mobile article and subscription-card p
 
 ## Core capabilities
 
+Facet targets Xiaohongshu (Little Red Book), WeChat Official Accounts, community courses, knowledge-payment materials, and project-style technical resumes. It doesn't just print a webpage to PDF — it first does template-agnostic `content flow` planning, then applies a visual theme, so every page's knowledge density, header/footer, full-bleed background, and share-image effect stay under control.
+
 - Markdown → HTML/CSS → Playwright PDF, fully local.
 - Plan content flow first, then render the visual template — avoids short content getting its own full page.
 - Auto-generates the share long-image `*.share.png` for Xiaohongshu / WeChat distribution.
@@ -147,11 +135,11 @@ Facet's bar for agents is low: edit Markdown, run shell, look at the rendered im
 
 ## Tutorial template previews
 
-These are cover previews of the 8 tutorial templates, to help you quickly gauge visual direction. Covers only show the aesthetic — every tutorial template actually reuses the same `content flow`: cover, table of contents, learning map, body, recap page, and long-image share all share the same content organization logic.
+These are cover previews of the 8 tutorial templates (the Warm Handbook cover is at the top of this page), to help you quickly gauge visual direction. Covers only show the aesthetic — every tutorial template actually reuses the same `content flow`: cover, table of contents, learning map, body, recap page, and long-image share all share the same content organization logic.
 
-| Warm Handbook | WeChat Magazine |
-| --- | --- |
-| ![Warm Handbook](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/warm-handbook.webp) | ![WeChat Magazine](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/wechat-magazine.webp) |
+| WeChat Magazine |
+| --- |
+| ![WeChat Magazine](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/wechat-magazine.webp) |
 
 | Creator Notebook | Course Workbook |
 | --- | --- |
